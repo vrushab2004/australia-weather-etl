@@ -2,10 +2,10 @@
 # pip install requests if not pre-installed
 # pip install psycopg2 pandas
 # pip install psycopg2-binary
-import requests       # Lets us call URLs (like a browser, but in Python code)
-import psycopg2       # Lets Python talk to a PostgreSQL database
-import pandas as pd   # Lets us create tables (DataFrames) and export CSV
-from datetime import datetime  # Lets us record the exact date and time
+import requests       # This help to call URLs (like a browser, but in Python code)
+import psycopg2       # This helps Python talk to a PostgreSQL database
+import pandas as pd   # This help to create tables (DataFrames) and export CSV
+from datetime import datetime  # Save each records exact date and time
 
 # Australian cities we want weather for
 CITIES = [
@@ -56,7 +56,7 @@ CITY_COORDS = {
 #  STEP 1 — EXTRACT
 #  Call the weather API and collect raw data for each city.
 print("=" * 55)
-print("   🌦️  AUSTRALIA WEATHER ETL PIPELINE")
+print("🌦️  AUSTRALIA WEATHER ETL PIPELINE")
 print("=" * 55)
 print("\n📡 STEP 1 — EXTRACTING data from API...\n")
  
@@ -119,7 +119,7 @@ for city in CITIES:
  
  # =============================================================
 #  STEP 2 — TRANSFORM
-#  Organise the data into a Pandas DataFrame (a table in Python).
+#  Organise the data into a Pandas DataFrame.
 #
 #  Think of a DataFrame like a spreadsheet:
 #    - Each dictionary in weather_data becomes one ROW
